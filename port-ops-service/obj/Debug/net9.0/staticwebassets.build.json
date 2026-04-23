@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "o4uppFJpcdJgGbCekmZxMDmpGTAW//09GAlr5kCRroU=",
+  "Source": "PortOpsService",
+  "BasePath": "_content/PortOpsService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,12 @@
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/node_modules
+**/dist
+**/bin
+**/obj
+**/.DS_Store
+.env
+data/*
+!data/uploads/
+backend/app.db
